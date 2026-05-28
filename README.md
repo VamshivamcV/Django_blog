@@ -4,6 +4,12 @@ A full-stack blog platform built with Django and Python, featuring user authenti
 
 **Live Demo → [vamshi.pythonanywhere.com](https://vamshi.pythonanywhere.com)**
 
+<img width="1270" height="714" alt="blog1" src="https://github.com/user-attachments/assets/e62a9c20-5ed9-4ef6-b7f8-88250c45b3bf" />
+<img width="1274" height="713" alt="blog2" src="https://github.com/user-attachments/assets/41f571bc-aa71-492c-b1b8-b48eea27b1d3" />
+<img width="1272" height="716" alt="blog4" src="https://github.com/user-attachments/assets/68e3ccc1-5a25-4746-8190-319dc09d81bf" />
+<img width="1275" height="716" alt="blog7" src="https://github.com/user-attachments/assets/3f5c4ad3-b1b2-4bfd-9328-ef198d338f34" />
+
+
 ---
 
 ## ✨ Features
