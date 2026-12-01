@@ -1,4 +1,4 @@
-# 📝 BlogCenter — Full Stack Blog Application
+# 📝 TechBlog — Full Stack Blog Application
 
 A full-stack blog platform built with Django and Python, featuring user authentication, post management, and a clean responsive UI styled with Tailwind CSS. Deployed and live on PythonAnywhere.
 
